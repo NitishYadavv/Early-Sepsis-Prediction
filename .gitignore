@@ -1,0 +1,28 @@
+# Restricted clinical datasets
+data/raw/
+data/processed/
+*.csv
+*.csv.gz
+*.parquet
+
+# Research outputs
+results/
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Environment and credentials
+.env
+.env.*
+!.env.example
+
+# macOS
+.DS_Store
+
+# Temporary files
+*.log
+*.tmp
